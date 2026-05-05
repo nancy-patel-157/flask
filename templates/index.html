@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="home">
+
+    <h1>Welcome to Flask Demo</h1>
+    <p class="subtitle">
+        This app demonstrates <strong>routing</strong>, <strong>forms</strong>, and <strong>REST APIs</strong>.
+    </p>
+
+    <div class="card">
+        <h3>📡 Try the API</h3>
+        <p>You can access the API endpoint below:</p>
+
+        <div class="api-box">
+            <code>http://127.0.0.1:5000/api/items</code>
+        </div>
+
+        <a href="{{ url_for('form') }}">
+            <button>Go to Form →</button>
+        </a>
+    </div>
+
+</div>
+{% endblock %}

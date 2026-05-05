@@ -1,0 +1,170 @@
+/* ========== RESET ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========== BODY ========== */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #333;
+}
+
+/* ========== NAVBAR ========== */
+nav {
+    background: #2c3e50;
+    padding: 12px 20px;
+    border-radius: 0 0 10px 10px;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #ecf0f1;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: #ecf0f1;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #1abc9c;
+}
+
+/* ========== MAIN CONTAINER ========== */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* ========== HOME PAGE ========== */
+.home {
+    text-align: center;
+}
+
+.subtitle {
+    margin: 10px 0 20px;
+    color: #555;
+}
+
+/* Card UI */
+.card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* API box */
+.api-box {
+    background: #f4f6f7;
+    padding: 12px;
+    border-radius: 6px;
+    font-family: monospace;
+    margin: 15px 0;
+    word-break: break-all;
+}
+
+/* ========== FORM ========== */
+.form-card {
+    margin-top: 15px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: 600;
+}
+
+/* Inputs */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.2s;
+}
+
+input:focus, textarea:focus {
+    border-color: #1abc9c;
+}
+
+/* Button */
+button {
+    background: #1abc9c;
+    border: none;
+    padding: 10px 18px;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #16a085;
+}
+
+/* ========== FLASH MESSAGES ========== */
+.flash-container {
+    max-width: 900px;
+    margin: 20px auto 0;
+    padding: 0 20px;
+}
+
+.flash {
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+/* Success */
+.success {
+    background: #eafaf1;
+    color: #27ae60;
+    border-left: 5px solid #27ae60;
+}
+
+/* Error */
+.error {
+    background: #fdecea;
+    color: #e74c3c;
+    border-left: 5px solid #e74c3c;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 600px) {
+    .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links {
+        margin-top: 10px;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
